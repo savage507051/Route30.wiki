@@ -4,14 +4,6 @@ Route30 is a client-side routing library. It was developed as free and open-sour
 
 Author: George Adams, Southwest Research Institute® (SwRI®)
 
-# Table of Contents
-- [Input Data Files](#input_data_files)
-- [Generated Route](#generated_route)
-- [References](#references)
-
-<div id='input_data_files'></div>
-
-<div id='input_data_files'></div>
 
 ## Input Data Files
 There are three data files: 
