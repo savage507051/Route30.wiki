@@ -4,7 +4,8 @@ Author: George Adams, Southwest Research Institute® (SwRI®)
 
 
 # Input Data Files
-There are three data files: 
+Three data files are needed for the library: a POI file and a street network consisting of a nodes and edges file. These files are described in the following sections.
+
 ## POI File (poi.geojson)
 This file is created from scratch. It has the following GeoJSON structure:
 
