@@ -48,7 +48,7 @@ This file represents the segments of a street network. This file was downloaded 
 
 
 # Generated Route
-The library returns the optimal route in GeoJSON format. It has the following GeoJSON Structure:  
+The library returns a close-to-optimal route in GeoJSON format. It has the following Structure:  
   
 <img src="https://user-images.githubusercontent.com/76443534/158044307-c12cefd0-670f-40a1-a74c-b6ec2d6a3d56.jpg" width="450" height="250"/>  
 
