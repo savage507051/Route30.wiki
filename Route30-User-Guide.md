@@ -56,6 +56,13 @@ The optimal route is a GeoJSON formatted output string containing a MultiLineStr
 
 In a future enhancement, individual paths will be included in this output as a feature collection within the properties.
 
+# Access the Library from a Web App
+
+## Initialize the Library
+
+## Generate a Route
+
+
 
 # References
 
