@@ -1,13 +1,11 @@
-# Route30
-
 Route30 is a client-side routing library. It was developed as free and open-source software (FOSS).
 
 Author: George Adams, Southwest Research Institute® (SwRI®)
 
 
-## Input Data Files
+# Input Data Files
 There are three data files: 
-### POI File (poi.geojson)
+## POI File (poi.geojson)
 This file is created from scratch. It has the following GeoJSON structure:
 
    <img src="https://user-images.githubusercontent.com/76443534/158044147-9ce1e7b8-a0ff-4d75-880b-515e3d0a59ed.jpg" width="300" height="300"/>  
@@ -24,7 +22,7 @@ This file is created from scratch. It has the following GeoJSON structure:
     In this implementation, the poi.geojson file is used as input to the routing library. The only required fields for POIs in the routing library are the "id" field, the "criteria" field, and the geometry. The other fields are only used for the demo web app. Therefore, a different and shorter poi.geojson file could have been used for the routing library.  
 
 
-### Nodes file (nodes.geojson)
+## Nodes file (nodes.geojson)
 This file represents the intersections of a street network. This file was downloaded from Harvard Dataverse (Boeing, 2017) as a shapefile. It was edited using QGIS to add a barrier field and then saved in GeoJSON format. It has the following GeoJSON structure:
 
     <img src="https://user-images.githubusercontent.com/76443534/158044245-6b39ca35-8cb1-4f76-8c3b-160116391656.jpg" width="300" height="300"/>  
@@ -33,7 +31,7 @@ This file represents the intersections of a street network. This file was downlo
     1. id, String \[required\]: unique identifier
     2. barrier, Boolean \[required\]: specifies if someone is prevented from passing through the intersection
 
-### Edges file (edges.geojson)
+## Edges file (edges.geojson)
 This file represents the segments of a street network. This file was downloaded from Harvard Dataverse (Boeing, 2017) as a shapefile. It was edited using QGIS to reduce the number of fields and to add a criteria field and a barrier field and then saved in GeoJSON format. It has the following GeoJSON structure:
 
     <img src="https://user-images.githubusercontent.com/76443534/158044289-6ba99aa7-609d-44c1-810b-04a3d914d441.jpg" width="400" height="300"/>  
@@ -48,7 +46,7 @@ This file represents the segments of a street network. This file was downloaded 
     7. barrier, Boolean \[required\]: specifies if someone is prevented from traversing the segment
 
 
-## Generated Route
+# Generated Route
 The library returns the optimal route in GeoJSON format. It has the following GeoJSON Structure:  
   
 <img src="https://user-images.githubusercontent.com/76443534/158044307-c12cefd0-670f-40a1-a74c-b6ec2d6a3d56.jpg" width="450" height="250"/>  
@@ -58,6 +56,6 @@ The optimal route is a GeoJSON formatted output string containing a MultiLineStr
 In a future enhancement, individual paths will be included in this output as a feature collection within the properties.
 
 
-## References
+# References
 
 Boeing, G. (2017). *U.S. Street Network Shapefiles, Node/Edge Lists, and GraphML Files.* https://doi.org/10.7910/DVN/CUWWYJ, Harvard Dataverse, V2.  
