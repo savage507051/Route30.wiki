@@ -44,7 +44,6 @@ There are three data files:
     6. criteria, StringList \[required\]: Filter criteria specified as a list of strings
     7. barrier, Boolean \[required\]: specifies if someone is prevented from traversing the segment
 
-<div id='generated_route'></div>
 
 ## Generated Route
 The library returns the optimal route in GeoJSON format. It has the following GeoJSON Structure:  
@@ -55,7 +54,6 @@ The optimal route is a GeoJSON formatted output string containing a MultiLineStr
 
 In a future enhancement, individual paths will be included in this output as a feature collection within the properties.
 
-<div id='references'></div>  
 
 ## References
 
