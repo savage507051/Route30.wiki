@@ -57,7 +57,7 @@ In a future enhancement, individual paths will be included in this output as a f
 
 # Access the Library from a Web App
 
-<img style="float: right;" src=https://user-images.githubusercontent.com/76443534/158708292-726bff91-0b06-412c-88e6-f60d3faf6d51.jpg width="250" height="450"/>
+<img src=https://user-images.githubusercontent.com/76443534/158708292-726bff91-0b06-412c-88e6-f60d3faf6d51.jpg width="250" height="450" float="right"/>
 
 There are only two commands (or calls) to the routing library.
 1. First, the web app commands the library to initialize itself with parameters it supplies. The library responds by initializing.
