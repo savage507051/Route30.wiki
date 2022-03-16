@@ -66,7 +66,10 @@ There are only two commands (or calls) to the routing library.
 
 The following sections describe these steps in more detail.
 
+<p>
 ## Initialize the Library
+
+</p>
 
 ## Generate a Route
 
