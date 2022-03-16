@@ -1,6 +1,7 @@
 Route30 is a client-side routing library. It was developed as free and open-source software (FOSS).
 
 Author: George Adams, Southwest Research Institute® (SwRI®)
+(210) 522-4957, gadams@swri.org
 
 
 # Input Data Files
