@@ -56,8 +56,11 @@ The optimal route is a GeoJSON formatted output string containing a MultiLineStr
 In a future enhancement, individual paths will be included in this output as a feature collection within the properties.
 
 # Access the Library from a Web App
+![steps](https://user-images.githubusercontent.com/76443534/158708292-726bff91-0b06-412c-88e6-f60d3faf6d51.jpg)
+
 There are only two commands (or calls) to the routing library.
 1. First, the web app commands the library to initialize itself with parameters it supplies. The library responds by initializing.
+
 2. Second, the web app commands the library to generate a route while passing any user-specified filters or constraints. The library responds with its generated best solution.
 
 The following sections describe these steps in more detail.
