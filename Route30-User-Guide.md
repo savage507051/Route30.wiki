@@ -67,9 +67,10 @@ There are only two commands (or calls) to the routing library.
 
 The following sections describe these steps in more detail.
 
-
 ## Initialize the Library
 
+<img src="https://user-images.githubusercontent.com/76443534/158718902-7de8121d-214d-40af-a06b-fa9c76d384f5.jpg" width="450" height="250"/>
+Step 1: The web app calls the first entry point, method R30LoadData, and passes the location of the three files: (POIs, Nodes, and Edges). All the entry points to the library are in the JavaScript file route30.js shown at the top of the list.
 
 
 ## Generate a Route
