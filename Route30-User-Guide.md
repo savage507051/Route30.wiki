@@ -83,6 +83,10 @@ Step 2 (continued): The library finishes initializing itself by reading the thre
 
 ## Generate a Route
 
+<img src="https://user-images.githubusercontent.com/76443534/158720338-57afa36d-bcca-4818-8cea-ac11fea189c9.jpg" width="450" height="250"/>
+
+Step 3: When the user wants a route to be generated, the web app calls method R30Generate and passes a route parameter. This is the second entry point to the library.
+
 
 
 # Perform a Tuning Analysis
