@@ -77,6 +77,10 @@ Step 1: The web app calls the first entry point, method R30LoadData, and passes 
 
 Step 2: When the library executes the routine to initialize itself, it first imports the routing library components which are the four modules shown above. These four modules include the distance matrix component, the route generation component, and their associated algorithms.
 
+<img src="https://user-images.githubusercontent.com/76443534/158719859-ac6df079-d3f2-4ae0-b33c-dfdaf3a17ad7.jpg" width="450" height="250"/>
+
+Step 2 (continued): The library finishes initializing itself by reading the three data files.
+
 ## Generate a Route
 
 
