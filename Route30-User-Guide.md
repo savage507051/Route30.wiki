@@ -70,10 +70,16 @@ The following sections describe these steps in more detail.
 ## Initialize the Library
 
 <img src="https://user-images.githubusercontent.com/76443534/158718902-7de8121d-214d-40af-a06b-fa9c76d384f5.jpg" width="450" height="250"/>
+
 Step 1: The web app calls the first entry point, method R30LoadData, and passes the location of the three files: (POIs, Nodes, and Edges). All the entry points to the library are in the JavaScript file route30.js shown at the top of the list.
 
+<img src="https://user-images.githubusercontent.com/76443534/158719389-fb4c10a1-26bf-4d0b-b21d-26e3b1c59df5.jpg" width="450" height="250"/>
+
+Step 2: When the library executes the routine to initialize itself, it first imports the routing library components which are the four modules shown above. These four modules include the distance matrix component, the route generation component, and their associated algorithms.
 
 ## Generate a Route
+
+
 
 # Perform a Tuning Analysis
 
