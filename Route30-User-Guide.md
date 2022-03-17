@@ -87,6 +87,13 @@ Step 2 (continued): The library finishes initializing itself by reading the thre
 
 Step 3: When the user wants a route to be generated, the web app calls method R30Generate and passes a route parameter. This is the second entry point to the library.
 
+<img src="https://user-images.githubusercontent.com/76443534/158720749-a46b81c2-a69a-45e8-96d5-6e579ed0af16.jpg" width="450" height="250"/>
+
+Step 3 (continued): The route parameter is in this format. The first entry is the maximum distance and, in this case, constrains the route to 3.5 km. The second entry is the user’s starting position. Next are filters for POIs followed by filters on edges. And last are parameters specific to the simulated annealing algorithm. These parameters are as follows:
+
+* maxDistance: The distance to constrain the route. In this case, the distance would be constrained to 3.5 km.
+* userStart: The user's starting position.
+* poiFilter: Filters on POIs. For the demo web app, if one or more of the elements shown here is left out, then POIs having that filter criterion will be left out. For example, if "church" is left out, then churches will be filtered out (i.e., not considered in the routing algorithm).
 
 
 # Perform a Tuning Analysis
