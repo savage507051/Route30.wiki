@@ -103,13 +103,16 @@ Step 4: In the last step, the routing library responds by running the algorithms
 
 This generated route includes three items for display on a web app:
 
-1. a total route distance in kilometers,
-2. an ordered list of POIs to be visited,
+1. A total route distance in kilometers,
+2. An ordered list of POIs to be visited,
 3. And Third, a geometry specifying the line segments making up the generated route.
 
-
 # Perform a Tuning Analysis
+Tuning the simulated annealing algorithm is the process of adjusting configuration parameters and measuring the algorithm’s performance. There are two configuration parameters used in the tuning analysis, and they set the number of transport or reversal processes conducted at each temperature step.
 
+These configuration parameters are the maximum successes and maximum attempts shown in the following flowchart. As shown in this flowchart, after a transport or reversal process completes, the algorithm checks to see how many new routes were accepted at that temperature. An accepted new route is a success. If there were enough successes, then the temperature is lowered, and the process is repeated. Otherwise, the algorithm checks to see if the limit on total attempts was reached. If so, the temperature may be lowered or possibly the end state has been reached. If all attempts have been tried and no better routes could be found, then the algorithm stops and returns the best solution.
+
+<img src="https://user-images.githubusercontent.com/76443534/158932124-82087ff9-28b2-4adf-b9cc-305b97cba270.jpg" width="300" height="300"/>
 
 # References
 
