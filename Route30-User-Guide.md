@@ -2,7 +2,7 @@ Route30 is a client-side routing library. It was developed as free and open-sour
 
 Author: George Adams, Southwest Research Institute® (SwRI®), (210) 522-4957, gadams@swri.org
 
-# 1.0 Input Data Files
+# 1.0 Configure Input Data Files
 Three data files are needed for the library: a POI file and a street network consisting of a nodes and edges file. These files are described in the following sections.
 
 ## 1.1 POI File (poi.geojson)
@@ -46,7 +46,7 @@ This file represents the segments of a street network. This file was downloaded 
     7. barrier, Boolean \[required\]: specifies if someone is prevented from traversing the segment
 
 
-# 2.0 Generated Route
+# 2.0 Generate a Route
 The library returns a close-to-optimal route in GeoJSON format. It has the following Structure:  
   
 <img src="https://user-images.githubusercontent.com/76443534/158044307-c12cefd0-670f-40a1-a74c-b6ec2d6a3d56.jpg" width="450" height="250"/>  
