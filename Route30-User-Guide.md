@@ -136,9 +136,9 @@ With maximum attempts fixed at 500 from step one of the tuning analysis, the max
 ## Access the Tuning Code in the Library
 The R30Generate entry point in file route30.js can be used to perform a tuning analysis. Within method R30Generate, the parameter "tuning" can be set to true to perform a tuning analysis. 
 
-<img src="https://user-images.githubusercontent.com/76443534/159018776-2e2caa9c-93d1-464b-90f9-b0e53c1ce752.jpg" width="550" height="800"/><br>
+<img src="https://user-images.githubusercontent.com/76443534/159018776-2e2caa9c-93d1-464b-90f9-b0e53c1ce752.jpg" width="100" height="50"/><br>
 
-
+Then, within R30Generate the code can be modified to change the maximum attempts parameter, maximum successes parameter, or number of POIs within the loop_parameters variable. The following code is setup for a performance evaluation of 5, 10, 15, 20, 25, and 30 POIs. However, loop_parameters could be changed to instead include values for maximum attempts or maximum successes. If maximum attempts or maximum successes is being evaluated, then the "acceptable" parameter would also be changed to look at 20 POIs. These changes can be made commenting out or uncommenting the lines of code that follow.
 
 
 
