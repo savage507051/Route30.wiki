@@ -123,8 +123,10 @@ As shown in Figure 11, the first parameter tuned was the maximum attempts at eac
 
 <figure>
 <img src="https://user-images.githubusercontent.com/76443534/158933002-bf5b51cd-c304-4ca8-a4b3-bb0815884a06.jpg" width="500" height="800"/>
-<figcaption>Tuning Maximum Attempts: Distance versus Scenario (Upper Figure), Computation Time versus Scenario (Lower Figure). The “X” marks the average for each scenario. The arrows mark the test scenario used to set the maximum attempts parameter. Selected 20 random POIs out of 30 for each repetition – 100 repetitions total for each test case.</figcaption>
+
+<figcaption>Tuning Maximum Attempts</figcaption>
 </figure>
+
 
 
 ## Set the Maximum Successes Parameter
