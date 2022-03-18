@@ -133,10 +133,13 @@ With maximum attempts fixed at 500 from step one of the tuning analysis, the max
 <img src="https://user-images.githubusercontent.com/76443534/159016528-a4c2282f-0173-423b-838e-0a5b5b743e8c.jpg" width="550" height="800"/><br>
 
 
-
-
-
 ## Access the Tuning Code in the Library
+The R30Generate entry point in file route30.js can be used to perform a tuning analysis. Within method R30Generate, the parameter "tuning" can be set to true to perform a tuning analysis. 
+
+<img src="https://user-images.githubusercontent.com/76443534/159018776-2e2caa9c-93d1-464b-90f9-b0e53c1ce752.jpg" width="550" height="800"/><br>
+
+
+
 
 
 # References
