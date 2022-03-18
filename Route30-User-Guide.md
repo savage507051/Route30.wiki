@@ -114,6 +114,17 @@ These configuration parameters are the maximum successes and maximum attempts sh
 
 <img src="https://user-images.githubusercontent.com/76443534/158932124-82087ff9-28b2-4adf-b9cc-305b97cba270.jpg" width="300" height="300"/>
 
+To determine the values for the configuration parameters, several test scenarios were run, and the results were evaluated for each scenario. For each test scenario, 100 routes were generated, and for each route, 20 POIs were selected at random. The goal of the tuning analysis was to look for results where generated route distances did not appear to increase and for which the amount of time to run the algorithm showed a drop.
+
+The tuning analysis was performed in two steps. First, the value for maximum attempts was determined. Afterwards, the value for maximum successes was determined. These two steps are described next.
+
+## Set the Maximum Attempts Parameter
+
+## Set the Maximum Successes Parameter
+
+## Access the Tuning Code in the Library
+
+
 # References
 
 Boeing, G. (2017). *U.S. Street Network Shapefiles, Node/Edge Lists, and GraphML Files.* https://doi.org/10.7910/DVN/CUWWYJ, Harvard Dataverse, V2.  
