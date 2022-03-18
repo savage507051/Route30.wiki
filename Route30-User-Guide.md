@@ -123,8 +123,11 @@ The first parameter tuned was the maximum attempts at each temperature. The maxi
 
 <img src="https://user-images.githubusercontent.com/76443534/158933002-bf5b51cd-c304-4ca8-a4b3-bb0815884a06.jpg" width="550" height="800"/><br>
 
-
 ## Step 2: Set the Maximum Successes Parameter
+With maximum attempts fixed at 500 from step one of the tuning analysis, the maximum successes parameter was lowered from 500 to 50. The upper plot shows little difference as the maximum successes parameter is lowered. Test E-7 was picked with maximum successes set to 150. This test case appeared to be the best choice because afterwards, Test E-8 shows the average distance increasing and Test E-9 shows a wider boxplot. In the lower plot, computation time shows a noticeable drop as maximum successes is lowered. Changing maximum successes from 500 (i.e., Test E-0) to 150 (i.e., Test E-7) results in a drop in average computation time from just over 800 msec to just under 600 msec.
+
+<img src="https://user-images.githubusercontent.com/76443534/159015359-a2acae10-66e4-4405-9368-af49e547936e.jpg" width="550" height="800"/><br>
+
 
 ## Access the Tuning Code in the Library
 
