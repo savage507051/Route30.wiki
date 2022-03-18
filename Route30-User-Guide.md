@@ -121,7 +121,7 @@ The tuning analysis was performed in two steps. First, the value for maximum att
 ## Step 1: Set the Maximum Attempts Parameter
 The first parameter tuned was the maximum attempts at each temperature. The maximum successes parameter was set equal to maximum attempts which effectively removes it from evaluation in this first step of the tuning analysis. The upper plot shows the change in generated route distance as maximum attempts is lowered from 2,000 down to 50. As shown in the upper plot, distance results are about the same up through Test E-0. Afterwards, distance begins to increase. As shown in the lower plot, reducing the configuration parameters from 2,000 attempts to 500 can lower the execution time for the algorithm from about 4 seconds to less than one second. So, in this first step of the analysis, Test E-0 was identified as having the best value for maximum attempts because distance results remained about the same (starting from Test A-0 and going through Test E-0), but the computation time showed a noticeable drop.
 
-<img src="https://user-images.githubusercontent.com/76443534/159016166-782a339e-e60a-4958-b0fc-81649890240c.jpg" width="650" height="800"/><br>
+<img src="https://user-images.githubusercontent.com/76443534/159016166-782a339e-e60a-4958-b0fc-81649890240c.jpg" width="550" height="800"/><br>
 
 
 
@@ -141,7 +141,7 @@ The R30Generate entry point in file route30.js can be used to perform a tuning a
 Then, within R30Generate the code can be modified to change the maximum attempts parameter, maximum successes parameter, or number of POIs within the loop_parameters variable. The following code is setup for a performance evaluation of 5, 10, 15, 20, 25, and 30 POIs. However, loop_parameters could be changed to instead include values for maximum attempts or maximum successes. If maximum attempts or maximum successes is being evaluated, then the "acceptable" parameter would also be changed to look at 20 POIs. These changes can be made by commenting out or uncommenting the lines of code that follow.
 
 
-<img src="https://user-images.githubusercontent.com/76443534/159026716-7e1fef3e-953c-40c1-a8e3-0e71b7ab67a6.jpg" width="500" height="600"/><br>
+<img src="https://user-images.githubusercontent.com/76443534/159026716-7e1fef3e-953c-40c1-a8e3-0e71b7ab67a6.jpg" width="600" height="650"/><br>
 
 
 
