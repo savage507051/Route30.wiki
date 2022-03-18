@@ -93,7 +93,19 @@ Step 3 (continued): The route parameter is in this format. The first entry is th
 
 * maxDistance: The distance to constrain the route. In this case, the distance would be constrained to 3.5 km.
 * userStart: The user's starting position.
-* poiFilter: Filters on POIs. For the demo web app, if one or more of the elements shown here is left out, then POIs having that filter criterion will be left out. For example, if "church" is left out, then churches will be filtered out (i.e., not considered in the routing algorithm).
+* poiFilter: Filters on POIs. For the demo web app, if one or more of the elements shown here is left out, then POIs having that filter criteria will be left out. For example, if "church" is left out, then churches will be filtered out (i.e., not considered in the routing algorithm).
+* edgeFilter: Filters on street segments (or edges). For the demo web app, street segments could be filtered out based on accessibility. An accessible street segment is one that is easier to walk on. So, for example, if only accessible street segments were wanted then "acc_no" could be left out.
+* algorithm: Parameters specific to the simulated annealing algorithm. These parameters are in order [5.0, 0.9, 200, 500, and 150] corresponding to [initial pseudo temperature, temperature factor (i.e., factor used to reduce the temperature for the next iteration), number of temperature steps, maximum attempts, and maximum successes].
+
+<img src="https://user-images.githubusercontent.com/76443534/158931142-5018b4f6-fd1c-498c-bf88-f0d721ad2833.jpg" width="450" height="250"/>
+
+Step 4: In the last step, the routing library responds by running the algorithms and returning its best solution in GeoJSON format. 
+
+This generated route includes three items for display on a web app:
+
+1. a total route distance in kilometers,
+2. an ordered list of POIs to be visited,
+3. And Third, a geometry specifying the line segments making up the generated route.
 
 
 # Perform a Tuning Analysis
