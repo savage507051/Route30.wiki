@@ -122,7 +122,7 @@ The tuning analysis was performed in two steps. First, the value for maximum att
 As shown in Figure 11, the first parameter tuned was the maximum attempts at each temperature. The maximum successes parameter was set equal to maximum attempts which effectively removes it from evaluation in this first step of the tuning analysis. The upper plot in Figure 11 shows the change in generated route distance as maximum attempts is lowered from 2,000 down to 50. As shown in the upper plot, distance results are about the same up through Test E-0. Afterwards, distance begins to increase. As shown in the lower plot, reducing the configuration parameters from 2,000 attempts to 500 can lower the execution time for the algorithm from about 4 seconds to less than one second. So, in this first step of the analysis, Test E-0 was identified as having the best value for maximum attempts because distance results remained about the same (starting from Test A-0 and going through Test E-0), but the computation time showed a noticeable drop.
 
 <figure>
-<img src="https://user-images.githubusercontent.com/76443534/158933002-bf5b51cd-c304-4ca8-a4b3-bb0815884a06.jpg" width="500" height="800"/>
+<img src="https://user-images.githubusercontent.com/76443534/158933002-bf5b51cd-c304-4ca8-a4b3-bb0815884a06.jpg" width="550" height="800"/><br>
 
 <figcaption>Tuning Maximum Attempts</figcaption>
 </figure>
