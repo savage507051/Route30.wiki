@@ -2,7 +2,7 @@ Route30 is a client-side routing library. It was developed as free and open-sour
 
 Author: George Adams, Southwest Research Institute® (SwRI®), (210) 522-4957, gadams@swri.org
 
-# Input Data Files
+# 1.0 Input Data Files
 Three data files are needed for the library: a POI file and a street network consisting of a nodes and edges file. These files are described in the following sections.
 
 ## POI File (poi.geojson)
