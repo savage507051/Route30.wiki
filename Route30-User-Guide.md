@@ -141,7 +141,7 @@ The R30Generate entry point in file route30.js can be used to perform a tuning a
 Then, within R30Generate the code can be modified to change the maximum attempts parameter, maximum successes parameter, or number of POIs within the loop_parameters variable. The following code is setup for a performance evaluation of 5, 10, 15, 20, 25, and 30 POIs. However, loop_parameters could be changed to instead include values for maximum attempts or maximum successes. If maximum attempts or maximum successes is being evaluated, then the "acceptable" parameter would also be changed to look at 20 POIs. These changes can be made by commenting out or uncommenting the lines of code that follow.
 
 
-<img src="https://user-images.githubusercontent.com/76443534/159026716-7e1fef3e-953c-40c1-a8e3-0e71b7ab67a6.jpg" width="300" height="300"/><br>
+<img src="https://user-images.githubusercontent.com/76443534/159026716-7e1fef3e-953c-40c1-a8e3-0e71b7ab67a6.jpg" width="500" height="600"/><br>
 
 
 
