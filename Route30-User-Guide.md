@@ -2,7 +2,7 @@ Route30 is a client-side routing library. It was developed as free and open-sour
 
 Author: George Adams, Southwest Research Institute® (SwRI®), (210) 522-4957, gadams@swri.org
 
-The demo web app can be accessed from the following QR code:
+A demo web app was developed to show how the library could be used. The demo web app can be accessed using the following QR code:
 
 ![Route30_QR](https://user-images.githubusercontent.com/76443534/159126640-fa3a9d6d-d21d-4d87-8db6-efef5c8d6f44.png)
 
