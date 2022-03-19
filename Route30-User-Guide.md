@@ -2,6 +2,10 @@ Route30 is a client-side routing library. It was developed as free and open-sour
 
 Author: George Adams, Southwest Research Institute® (SwRI®), (210) 522-4957, gadams@swri.org
 
+The demo web app can be accessed from the following QR code:
+
+![Route30_QR](https://user-images.githubusercontent.com/76443534/159126640-fa3a9d6d-d21d-4d87-8db6-efef5c8d6f44.png)
+
 # 1.0 Configure Input Data Files
 Three data files are needed for the library: a POI file and a street network consisting of a nodes and edges file. These files are described in the following sections.
 
