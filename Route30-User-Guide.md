@@ -73,25 +73,25 @@ The following sections describe these steps in more detail.
 
 ## 3.1 Initialize the Library
 
-<img src="https://user-images.githubusercontent.com/76443534/158718902-7de8121d-214d-40af-a06b-fa9c76d384f5.jpg" width="450" height="250"/>
+<img src="https://user-images.githubusercontent.com/76443534/158718902-7de8121d-214d-40af-a06b-fa9c76d384f5.jpg" width="500" height="288"/>
 
 Step 1: The web app calls the first entry point, method R30LoadData, and passes the location of the three files: (POIs, Nodes, and Edges). All the entry points to the library are in the JavaScript file route30.js shown at the top of the list.
 
-<img src="https://user-images.githubusercontent.com/76443534/158719389-fb4c10a1-26bf-4d0b-b21d-26e3b1c59df5.jpg" width="450" height="250"/>
+<img src="https://user-images.githubusercontent.com/76443534/158719389-fb4c10a1-26bf-4d0b-b21d-26e3b1c59df5.jpg" width="500" height="292"/>
 
 Step 2: When the library executes the routine to initialize itself, it first imports the routing library components which are the four modules shown above. These four modules include the distance matrix component, the route generation component, and their associated algorithms.
 
-<img src="https://user-images.githubusercontent.com/76443534/158719859-ac6df079-d3f2-4ae0-b33c-dfdaf3a17ad7.jpg" width="450" height="250"/>
+<img src="https://user-images.githubusercontent.com/76443534/158719859-ac6df079-d3f2-4ae0-b33c-dfdaf3a17ad7.jpg" width="500" height="285"/>
 
 Step 2 (continued): The library finishes initializing itself by reading the three data files.
 
 ## 3.2 Generate a Route
 
-<img src="https://user-images.githubusercontent.com/76443534/158720338-57afa36d-bcca-4818-8cea-ac11fea189c9.jpg" width="450" height="250"/>
+<img src="https://user-images.githubusercontent.com/76443534/158720338-57afa36d-bcca-4818-8cea-ac11fea189c9.jpg" width="500" height="291"/>
 
 Step 3: When the user wants a route to be generated, the web app calls method R30Generate and passes a route parameter. This is the second entry point to the library.
 
-<img src="https://user-images.githubusercontent.com/76443534/158720749-a46b81c2-a69a-45e8-96d5-6e579ed0af16.jpg" width="450" height="250"/>
+<img src="https://user-images.githubusercontent.com/76443534/158720749-a46b81c2-a69a-45e8-96d5-6e579ed0af16.jpg" width="500" height="274"/>
 
 Step 3 (continued): The route parameter is in this format. The first entry is the maximum distance and, in this case, constrains the route to 3.5 km. The second entry is the user’s starting position. Next are filters for POIs followed by filters on edges. And last are parameters specific to the simulated annealing algorithm. These parameters are as follows:
 
@@ -101,7 +101,7 @@ Step 3 (continued): The route parameter is in this format. The first entry is th
 * edgeFilter: Filters on street segments (or edges). For the demo web app, street segments could be filtered out based on accessibility. An accessible street segment is one that is easier to walk on. So, for example, if only accessible street segments were wanted then "acc_no" could be left out.
 * algorithm: Parameters specific to the simulated annealing algorithm. These parameters are in order [5.0, 0.9, 200, 500, and 150] corresponding to [initial pseudo temperature, temperature factor (i.e., factor used to reduce the temperature for the next iteration), number of temperature steps, maximum attempts, and maximum successes].
 
-<img src="https://user-images.githubusercontent.com/76443534/158931142-5018b4f6-fd1c-498c-bf88-f0d721ad2833.jpg" width="450" height="250"/>
+<img src="https://user-images.githubusercontent.com/76443534/158931142-5018b4f6-fd1c-498c-bf88-f0d721ad2833.jpg" width="500" height="260"/>
 
 Step 4: In the last step, the routing library responds by running the algorithms and returning its best solution in GeoJSON format. 
 
