@@ -38,16 +38,16 @@ This file represents the intersections of a street network. This file was downlo
 ## 1.3 Edges file (edges.geojson)
 This file represents the segments of a street network. This file was downloaded from Harvard Dataverse (Boeing, 2017) as a shapefile. It was edited using QGIS to reduce the number of fields and to add a criteria field and a barrier field and then saved in GeoJSON format. It has the following GeoJSON structure:
 
-<img src="https://user-images.githubusercontent.com/76443534/158044289-6ba99aa7-609d-44c1-810b-04a3d914d441.jpg" width="400" height="300"/>  
+<img src="https://user-images.githubusercontent.com/76443534/159998293-39b6879d-38fc-43f2-96b0-42a014dde390.jpg" width="400" height="400"/>  
 
     Field definitions:
-    1. id, String \[required\]: unique identifier
-    2. from, String \[required\]: starting node (corresponds to a node in the nodes file)
+    1. id, String [required]: unique identifier
+    2. from, String [required]: starting node (corresponds to a node in the nodes file)
     3. name, StringList: list of street names for this segment
-    4. to, String \[required\]: ending node (corresponds to a node in the nodes file)
-    5. length, Real (double) \[required\]: length of segment in meters
-    6. criteria, StringList \[required\]: Filter criteria specified as a list of strings
-    7. barrier, Boolean \[required\]: specifies if someone is prevented from traversing the segment
+    4. to, String [required]: ending node (corresponds to a node in the nodes file)
+    5. length, Real (double) [required]: length of segment in meters
+    6. criteria, StringList [required]: Filter criteria specified as a list of strings
+    7. barrier, Boolean [required]: specifies if someone is prevented from traversing the segment
 
 
 # 2.0 Generate a Route
