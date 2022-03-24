@@ -12,14 +12,14 @@ Three data files are needed for the library: a POI file and a street network con
 ## 1.1 POI File (poi.geojson)
 This file is created from scratch. It has the following GeoJSON structure:
 
-   <img src="https://user-images.githubusercontent.com/76443534/159997065-17dd06cd-f3fe-447d-9c98-b500ac944214.jpg" width="300" height="292"/>  
+   <img src="https://user-images.githubusercontent.com/76443534/159997065-17dd06cd-f3fe-447d-9c98-b500ac944214.jpg" width="400" height="389"/>  
 
     Field definitions:
     1. id, String [required]: unique identifier
     2. name, String: POI name
     3. priority, Integer: Priority was intended to be used when limiting the length of a path. It is not used in this implementation
     4. popup, String: Text to be displayed in a popup
-    5. criteria, StringList \[required\]: Filter criteria specified as a list of strings
+    5. criteria, StringList [required]: Filter criteria specified as a list of strings
     6. Year, Integer: The year the property was built
     7. Address, String: The address of the property
 
