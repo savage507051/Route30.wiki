@@ -53,7 +53,7 @@ This file represents the segments of a street network. This file was downloaded 
 # 2.0 Generate a Route
 The library returns a close-to-optimal route in GeoJSON format. It has the following Structure:  
 
-<img src="https://user-images.githubusercontent.com/76443534/159999413-52abc001-966f-48ad-b9d7-8656195fa5cd.jpg" width="500" height="226"/>  
+<img src="https://user-images.githubusercontent.com/76443534/159999413-52abc001-966f-48ad-b9d7-8656195fa5cd.jpg" width="600" height="271"/>  
 
 The optimal route is a GeoJSON formatted output string containing a MultiLineString feature with a distance property and path property. The distance property provides the optimal route's distance; the path property provides the sequence of POIs on the optimal route.  
 
