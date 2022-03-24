@@ -38,7 +38,7 @@ This file represents the intersections of a street network. This file was downlo
 ## 1.3 Edges file (edges.geojson)
 This file represents the segments of a street network. This file was downloaded from Harvard Dataverse (Boeing, 2017) as a shapefile. It was edited using QGIS to reduce the number of fields and to add a criteria field and a barrier field and then saved in GeoJSON format. It has the following GeoJSON structure:
 
-<img src="https://user-images.githubusercontent.com/76443534/159998293-39b6879d-38fc-43f2-96b0-42a014dde390.jpg" width="400" height="278"/>  
+<img src="https://user-images.githubusercontent.com/76443534/159998293-39b6879d-38fc-43f2-96b0-42a014dde390.jpg" width="500" height="348"/>  
 
     Field definitions:
     1. id, String [required]: unique identifier
