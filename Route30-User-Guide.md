@@ -29,11 +29,11 @@ In this implementation, the poi.geojson file is used as input to the routing lib
 ## 1.2 Nodes file (nodes.geojson)
 This file represents the intersections of a street network. This file was downloaded from Harvard Dataverse (Boeing, 2017) as a shapefile. It was edited using QGIS to add a barrier field and then saved in GeoJSON format. It has the following GeoJSON structure:
 
-<img src="https://user-images.githubusercontent.com/76443534/158044245-6b39ca35-8cb1-4f76-8c3b-160116391656.jpg" width="300" height="300"/>  
+<img src="https://user-images.githubusercontent.com/76443534/159997749-8ed572fe-b6ca-4afb-b9e4-f26fb235a9cf.jpg" width="400" height="311"/> 
 
     Field definitions:
-    1. id, String \[required\]: unique identifier
-    2. barrier, Boolean \[required\]: specifies if someone is prevented from passing through the intersection
+    1. id, String [required]: unique identifier
+    2. barrier, Boolean [required]: specifies if someone is prevented from passing through the intersection
 
 ## 1.3 Edges file (edges.geojson)
 This file represents the segments of a street network. This file was downloaded from Harvard Dataverse (Boeing, 2017) as a shapefile. It was edited using QGIS to reduce the number of fields and to add a criteria field and a barrier field and then saved in GeoJSON format. It has the following GeoJSON structure:
