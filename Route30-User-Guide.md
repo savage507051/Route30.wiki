@@ -1,4 +1,4 @@
-Route30 is a client-side routing library. It was developed as free and open-source software (FOSS).
+This user guide provides more detailed information on how to use Route30 in your own web app.
 
 Author: George Adams, Southwest Research Institute® (SwRI®), (210) 522-4957, gadams@swri.org
 
