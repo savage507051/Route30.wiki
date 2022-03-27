@@ -6,6 +6,13 @@ A demo web app was developed to show how the library could be used. The demo web
 
 ![Route30_QR](https://user-images.githubusercontent.com/76443534/159126640-fa3a9d6d-d21d-4d87-8db6-efef5c8d6f44.png)
 
+## Additional Information
+To see more information on how to build your own web app and use the library, see the user guide under the wiki tab.
+
+Background on routing and more detailed information on Route30 is in the final report: https://github.com/savage507051/Route30/blob/main/Final_Report/FinalReport.pdf.
+
+Route30 was presented at the 2022 Texas GIS Forum on March 9, 2022 in Austin, Texas. The presentation and associated speaker notes can be downloaded from: https://github.com/savage507051/Route30/tree/main/Presentation.
+
 # 1.0 Design
 The routing library is designed with two components: 1) a distance matrix component and 2) a route generation component. The goal of the distance matrix component is to find the shortest path between every pair of points of interest (POIs). It uses the A-Star algorithm to find the shortest path. The purpose of the route generation component is to generate a route that is close to optimal for a set of POIs. It uses the simulated annealing algorithm to find a best solution and generate the route. These algorithms are described next.
 
