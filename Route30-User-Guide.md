@@ -110,7 +110,7 @@ Step 3 (continued): The route parameter is in this format. The first entry is th
 * userStart: The user's starting position.
 * poiFilter: Filters on POIs. For the demo web app, if one or more of the elements shown here is left out, then POIs having that filter criteria will be left out. For example, if "church" is left out, then churches will be filtered out (i.e., not considered in the routing algorithm).
 * edgeFilter: Filters on street segments (or edges). For the demo web app, street segments could be filtered out based on accessibility. An accessible street segment is one that is easier to walk on. So, for example, if only accessible street segments were wanted then "acc_no" could be left out.
-* algorithm: Parameters specific to the simulated annealing algorithm. These parameters are in order [5.0, 0.9, 200, 500, and 150] corresponding to [initial pseudo temperature, temperature factor (i.e., factor used to reduce the temperature for the next iteration), number of temperature steps, maximum attempts, and maximum successes].
+* algorithm: Parameters specific to the simulated annealing algorithm. These parameters are in order [5.0, 0.9, 200, 500, and 150] corresponding to [initial pseudo temperature, temperature factor (i.e., factor used to reduce the temperature for the next iteration), number of temperature steps, maximum attempts, and maximum successes]. The last two parameters (maximum attempts and maximum successes) are used to tune the simulated annealing algorithm. In your own web app, you can use these values or modify them to suit your problem. 
 
 <img src="https://user-images.githubusercontent.com/76443534/158931142-5018b4f6-fd1c-498c-bf88-f0d721ad2833.jpg" width="500" height="260"/>
 
@@ -123,9 +123,9 @@ This generated route includes three items for display on a web app:
 3. And Third, a geometry specifying the line segments making up the generated route.
 
 # 5.0 Perform a Tuning Analysis
-Tuning the simulated annealing algorithm is the process of adjusting configuration parameters and measuring the algorithm’s performance. There are two configuration parameters used in the tuning analysis, and they set the number of transport or reversal processes conducted at each temperature step.
+Tuning the simulated annealing algorithm is the process of adjusting configuration parameters and measuring the algorithm’s performance. There are two configuration parameters used in the tuning analysis (i.e., maximum attempts and maximum successes), and they set the number of transport or reversal processes conducted at each temperature step. For the demo web app, these values are 500 maximum attempts with 150 maximum successes. In your own web app, you can use these values or modify them to suit your problem by performing this tuning analysis.
 
-These configuration parameters are the maximum successes and maximum attempts shown in the following flowchart. As shown in this flowchart, after a transport or reversal process completes, the algorithm checks to see how many new routes were accepted at that temperature. An accepted new route is a success. If there were enough successes, then the temperature is lowered, and the process is repeated. Otherwise, the algorithm checks to see if the limit on total attempts was reached. If so, the temperature may be lowered or possibly the end state has been reached. If all attempts have been tried and no better routes could be found, then the algorithm stops and returns the best solution.
+The maximum successes and maximum attempts are shown in the following flowchart. After a transport or reversal process completes, the algorithm checks to see how many new routes were accepted at that temperature. An accepted new route is a success. If there were enough successes, then the temperature is lowered, and the process is repeated. Otherwise, the algorithm checks to see if the limit on total attempts was reached. If so, the temperature may be lowered or possibly the end state has been reached. If all attempts have been tried and no better routes could be found, then the algorithm stops and returns the best solution.
 
 <img src="https://user-images.githubusercontent.com/76443534/158932124-82087ff9-28b2-4adf-b9cc-305b97cba270.jpg" width="300" height="300"/>
 
@@ -154,5 +154,22 @@ Then, within R30Generate the code can be modified to change the maximum attempts
 <img src="https://user-images.githubusercontent.com/76443534/159026716-7e1fef3e-953c-40c1-a8e3-0e71b7ab67a6.jpg" width="600" height="324"/><br>
 
 # 6.0 References
+Boeing, G. (2017). *U.S. Street Network Shapefiles, Node/Edge Lists, and GraphML Files.* https://doi.org/10.7910/DVN/CUWWYJ, Harvard Dataverse, V2. 
 
-Boeing, G. (2017). *U.S. Street Network Shapefiles, Node/Edge Lists, and GraphML Files.* https://doi.org/10.7910/DVN/CUWWYJ, Harvard Dataverse, V2.                
+Dere, Esat & Durdu, Akif. (2018). Usage of the A* Algorithm to Find the Shortest Path in Transportation Systems. Accessed September 4, 2021, from https://www.researchgate.net/publication/325415675_Usage_of_the_A_Algorithm_to_Find_the_Shortest_Path_in_Transportation_Systems.
+
+Jacobson, L. (2013). *Simulated annealing for beginners.* Accessed August 24, 2021, from https://www.theprojectspot.com/tutorial-post/simulated-annealing-algorithm-for-beginners/6.  
+
+Lester, P. (2005). *A\* pathfinding for beginners.* Accessed September 4, 2021, from http://csis.pace.edu/~benjamin/teaching/cs627/webfiles/Astar.pdf.  
+
+Lojkine, O. (2018). *Salesman.* Accessed August 24, 2021, from https://github.com/lovasoa/salesman.js.  
+
+Press, W. H., Teukolsky, S.A, Vetterling, W.T., & Flannery, B.P. (1992). *Numerical recipes in C (2nd ed.).* Cambridge, UK: Cambridge University Press.  
+
+Roy, B. (2019). *A-Star (A\*) search algorithm.* Accessed September 4, 2021, from https://towardsdatascience.com/a-star-a-search-algorithm-eb495fb156bb.  
+
+Schneider, T. (2014). *The traveling salesman with simulated annealing, R, and Shiny.* Accessed August 24, 2021, from https://toddwschneider.com/posts/traveling-salesman-with-simulated-annealing-r-and-shiny/.  
+
+Swift, N. (2017). *Easy A\* (star) pathfinding.* Accessed September 4, 2021, from https://medium.com/@nicholas.w.swift/easy-a-star-pathfinding-7e6689c7f7b2.  
+
+Walker, J. (2018). *Simulated annealing – The travelling salesman problem.* Accessed August 24, 2021, from https://www.fourmilab.ch/documents/travelling/anneal/.               
