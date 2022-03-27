@@ -11,8 +11,6 @@ The demo web app is an historical walking tour in Castroville Texas. There are 3
 ![Route30_QR](https://user-images.githubusercontent.com/76443534/159126640-fa3a9d6d-d21d-4d87-8db6-efef5c8d6f44.png)
 
 ## 1.2 Additional Information
-To see more information on how to build your own web app and use the library, see the user guide under the wiki tab.
-
 Background on routing and more detailed information on Route30 is in the final report: https://github.com/savage507051/Route30/blob/main/Final_Report/FinalReport.pdf.
 
 Route30 was presented at the 2022 Texas GIS Forum on March 9, 2022 in Austin, Texas. The presentation and associated speaker notes can be downloaded from: https://github.com/savage507051/Route30/tree/main/Presentation.
