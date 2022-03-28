@@ -18,6 +18,8 @@ Route30 was presented at the 2022 Texas GIS Forum on March 9, 2022 in Austin, Te
 # 2.0 Design
 The routing library is designed with two components: 1) a distance matrix component and 2) a route generation component. The distance matrix component takes a set of POIs and a street network (nodes and edges) as input. It finds the shortest path between every pair of POIs and outputs this information in the form of a distance matrix using the A-Star algorithm to find the shortest paths. The purpose of the route generation component is to generate a route that is close to optimal for a set of POIs. It takes a distance matrix and set of POIs as input and uses the simulated annealing algorithm to find a best solution and generate the route. These algorithms are described next.
 
+Note that a route parameter is passed to both the distance matrix component and the route generation component. For the distance matrix component, this parameter contains filters on edges. For the route generation component, the route parameter contains POI filters and parameters specific to the simulated annealing algorithm. The route parameter is described more fully in Section 5.3.2.
+
 <img src="https://user-images.githubusercontent.com/76443534/160296850-edcb6dca-3a6a-49e9-a305-fd00f1337a65.jpg" width="300" height="131"/><br>
 
 ## 2.1 A-Star Algorithm
