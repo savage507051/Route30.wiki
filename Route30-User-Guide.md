@@ -6,7 +6,7 @@ Author: George Adams, Southwest Research Institute® (SwRI®), (210) 522-4957, g
 Route30 is a free and open-source software client-side routing library. The library generates close to optimal (or shortest path) routes through a series of points of interest (POIs). The generated route is constrained by user input where users can filter POIs, constrain the path to specific types of roadway segments, and limit the length of the optimal route. In addition to the routing library, a demo web app was developed to show how the library could be used.
 
 ## 1.1 Demo Web App
-The demo web app is an historical walking tour in Castroville Texas. There are 30 POIs. The demo web app can be accessed using the following QR code:
+The demo web app is an historical walking tour in Castroville Texas. There are 30 POIs. The [README](https://github.com/savage507051/Route30/blob/main/README.md) file describes the web app and associated user interface screens. The demo web app can be accessed using the following QR code:
 
 ![Route30_QR](https://user-images.githubusercontent.com/76443534/159126640-fa3a9d6d-d21d-4d87-8db6-efef5c8d6f44.png)
 
