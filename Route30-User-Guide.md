@@ -1,4 +1,4 @@
-This user guide provides more detailed information on how to use Route30 in your own web app.
+The purpose of this user guide is to provide more detailed information on how to use Route30 in your own web app.
 
 Author: George Adams, Southwest Research Institute® (SwRI®), (210) 522-4957, gadams@swri.org
 
